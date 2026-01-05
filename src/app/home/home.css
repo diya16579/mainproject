@@ -1,0 +1,42 @@
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    text-align: center;
+    font-family: sans-serif;
+    background-image: url('https://wallpaperaccess.com/full/2593068.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    /* Ensure text is visible on dark/complex background */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    /* Enhance readability */
+}
+
+h1 {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1.5rem;
+    color: #f0f0f0;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}

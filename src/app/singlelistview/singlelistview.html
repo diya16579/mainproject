@@ -1,0 +1,9 @@
+<div class="card-container">
+    <div class="card">
+        <img [src]="singleproduct.thumbnail" alt="Product Image" class="product-img" height="200" width="200" />
+        <h2>{{singleproduct?.title}}</h2>
+        <p>{{singleproduct?.price}}</p>
+        <p>{{singleproduct?.description}}</p>
+        <button [routerLink]="['/card']" class="btn btn-secondary mt-3">Back to Products</button>
+    </div>
+</div>
